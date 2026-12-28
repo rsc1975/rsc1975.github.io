@@ -1,0 +1,314 @@
+<!doctype html>
+<!--
+  La política de privacidad de n00n. Va en https://dvlpr.tech/n00n/privacy/ (ver docs/publicar.md).
+  Tiene que decir lo mismo que hace la app: si cambian los permisos, lo que se guarda o se añade algo que
+  use la red, se cambia aquí en los seis idiomas, con la fecha.
+  No carga nada de fuera. Sin JavaScript se ven todos los idiomas, uno debajo de otro.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>n00n: Privacy policy</title>
+<meta name="description" content="Privacy policy of n00n, a clock widget for Android.">
+<link rel="canonical" href="https://dvlpr.tech/n00n/privacy/">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f2f6f4; --border: #c9d4cf; --strong: #0f1513; --text: #25302c; --muted: #586962;
+    --chosen: #c3ee4a; --on-chosen: #1b2400; --eye: #0f1513; --eye-fill: #c3ee4a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1513; --border: #33403b; --strong: #fff; --text: #e2ebe6; --muted: #97a8a0;
+      --eye: #c3ee4a; --eye-fill: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0 auto; max-width: 42rem; padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg); color: var(--text);
+    font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .logo { display: block; width: 7.5rem; height: auto; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.75rem 0 2.5rem; }
+  nav a {
+    padding: .5rem .875rem; border: 1px solid var(--border); border-radius: 2rem;
+    color: var(--text); font-size: .9375rem; line-height: 1.4; text-decoration: none;
+  }
+  nav a[aria-current] { background: var(--chosen); border-color: var(--chosen); color: var(--on-chosen); }
+  section + section { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--border); }
+  /* El margen, para que un enlace como #es deje la página arriba del todo, con los idiomas a la vista. */
+  .one section { display: none; margin: 0; padding: 0; border: 0; scroll-margin-top: 100vh; }
+  .one section.on { display: block; }
+  h1, h2 { color: var(--strong); line-height: 1.25; text-wrap: balance; }
+  h1 { margin: 0; font-size: 1.875rem; }
+  h2 { margin: 2.25rem 0 .5rem; font-size: 1.25rem; }
+  .date { margin: .375rem 0 1.5rem; color: var(--muted); font-size: .9375rem; }
+  .lead { color: var(--strong); font-size: 1.1875rem; }
+  p { margin: .75rem 0; }
+  ul { margin: .75rem 0; padding-left: 1.25rem; }
+  li { margin: .375rem 0; }
+  p a { color: var(--strong); text-underline-offset: .2em; }
+  a:focus-visible { outline: 2px solid var(--strong); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<header>
+<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 -33 450 122" role="img" aria-label="n00n"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="22" stroke="var(--strong)"><path transform="translate(11 0)" d="M0 0V78M0 30A30 30 0 0 1 60 30V78"/><g transform="translate(157 28)"><circle r="50"/><path stroke-width="12" d="M0 0L-14.745 -10.324M0 0L23.383 -13.5"/></g><g transform="translate(293 28)" stroke="var(--eye)"><circle r="50" style="fill:var(--eye-fill)"/><path stroke-width="13" d="M-4 0H25"/><circle cx="-24" r="7.5" stroke="none" style="fill:var(--eye)"/></g><path transform="translate(379 0)" d="M0 0V78M0 30A30 30 0 0 1 60 30V78"/></g></svg>
+<nav aria-label="Language">
+<a href="#en" lang="en">English</a>
+<a href="#es" lang="es">Español</a>
+<a href="#pt" lang="pt">Português</a>
+<a href="#de" lang="de">Deutsch</a>
+<a href="#fr" lang="fr">Français</a>
+<a href="#it" lang="it">Italiano</a>
+</nav>
+</header>
+<main>
+
+<section id="en" lang="en">
+<h1>n00n privacy policy</h1>
+<p class="date">Last updated: December 28, 2026</p>
+<p class="lead">n00n doesn’t collect your data or send it to anyone. It has no accounts, no ads and no analytics, and it doesn’t connect to the internet.</p>
+<p>This policy covers n00n, the Android app made by Roberto Sánchez.</p>
+<h2>What the app stores</h2>
+<p>To do its job, n00n stores what you enter on your device:</p>
+<ul>
+<li><strong>Alarms:</strong> time, days, name, color and how they alert you.</li>
+<li><strong>Timer:</strong> its length and when it ends.</li>
+<li><strong>Reminders:</strong> name, description and times. If you use them for medication, that text may say something about your health.</li>
+<li><strong>Widgets and screen saver:</strong> their design and, if you pick one, the city whose time they show. You choose it from a list: n00n doesn’t use your location.</li>
+<li><strong>Settings:</strong> the theme, for example, or how long to snooze.</li>
+</ul>
+<p>It’s all kept in the app’s private storage, which other apps can’t read. Neither the developer nor any third party receives it.</p>
+<h2>Android backup</h2>
+<p>If backup is turned on for your device, Android may include this data in the backup in your Google Account and copy it to a new phone. Android does this, not n00n, and the developer can’t see that copy. You can turn it off in Android settings.</p>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Notifications and full screen:</strong> to show alarms, the timer and reminders, even when the phone is locked.</li>
+<li><strong>Exact alarms, running in the background and keeping the phone awake:</strong> to go off on time and keep ringing when the app is closed.</li>
+<li><strong>Running at startup:</strong> to set your alarms again after a restart.</li>
+<li><strong>Vibration:</strong> to alert you without sound.</li>
+</ul>
+<p>Alarms can also flash the flashlight. n00n doesn’t take photos or record video.</p>
+<p>Android may also list access to the network, to storage and to display over other apps. These are added by the tools n00n is built with, and the app doesn’t use them.</p>
+<p>When the phone is locked, an alarm’s name is visible when it alerts you. A reminder’s name is visible only if your phone shows notification content there.</p>
+<h2>If you install it from Google Play</h2>
+<p>Google handles your download under <a href="https://policies.google.com/privacy">its own privacy policy</a>. It gives the developer overall statistics and, if you’ve agreed to share usage data on Android, crash reports. Neither says who you are.</p>
+<h2>How long data is kept and how to delete it</h2>
+<p>Data stays on your device until you delete it. You can delete each alarm or reminder in the app, or everything at once by clearing the app’s storage in Android settings or uninstalling it. Backups are managed from your Google Account.</p>
+<h2>Contact</h2>
+<p>For any privacy question, write to <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Your address and message are used only to reply to you, and are deleted if you ask.</p>
+<h2>Changes</h2>
+<p>If any of this changes, this page and its date will be updated.</p>
+</section>
+
+<section id="es" lang="es">
+<h1>Política de privacidad de n00n</h1>
+<p class="date">Última actualización: 28 de diciembre de 2026</p>
+<p class="lead">n00n no recoge tus datos ni se los envía a nadie. No tiene cuentas, anuncios ni analítica, y no se conecta a Internet.</p>
+<p>Esta política es la de n00n, la app para Android hecha por Roberto Sánchez.</p>
+<h2>Qué guarda la app</h2>
+<p>Para funcionar, n00n guarda en tu dispositivo lo que pones en ella:</p>
+<ul>
+<li><strong>Alarmas:</strong> hora, días, nombre, color y cómo avisan.</li>
+<li><strong>Temporizador:</strong> cuánto dura y cuándo acaba.</li>
+<li><strong>Recordatorios:</strong> nombre, descripción y horas. Si los usas para medicinas, ese texto puede decir algo de tu salud.</li>
+<li><strong>Widgets y salvapantallas:</strong> su diseño y, si eliges una, la ciudad de la que enseñan la hora. Se elige de una lista: n00n no usa tu ubicación.</li>
+<li><strong>Ajustes:</strong> por ejemplo, el tema o cuánto se pospone una alarma.</li>
+</ul>
+<p>Todo queda en el espacio privado de la app, que las demás no pueden leer. No lo recibe ni el autor ni ningún tercero.</p>
+<h2>La copia de seguridad de Android</h2>
+<p>Si tienes activada la copia de seguridad del dispositivo, Android puede incluir estos datos en la de tu cuenta de Google y pasarlos a un móvil nuevo. Lo hace Android, no n00n, y el autor no puede ver esa copia. Se desactiva en los ajustes de Android.</p>
+<h2>Permisos</h2>
+<ul>
+<li><strong>Notificaciones y pantalla completa:</strong> para enseñar las alarmas, el temporizador y los recordatorios, también con el móvil bloqueado.</li>
+<li><strong>Alarmas exactas, funcionar en segundo plano y mantener el móvil activo:</strong> para sonar en punto y seguir sonando con la app cerrada.</li>
+<li><strong>Ejecutarse al encender:</strong> para volver a poner tus alarmas después de reiniciar.</li>
+<li><strong>Vibración:</strong> para avisar sin sonido.</li>
+</ul>
+<p>Las alarmas también pueden hacer parpadear la linterna. n00n no hace fotos ni graba vídeo.</p>
+<p>Android puede mostrar además el acceso a la red, al almacenamiento y a mostrarse sobre otras apps. Los añaden las herramientas con las que está hecha n00n, y la app no los usa.</p>
+<p>Con el móvil bloqueado, el nombre de una alarma se ve cuando avisa. El de un recordatorio, solo si tu móvil enseña ahí el contenido de las notificaciones.</p>
+<h2>Si la instalas desde Google Play</h2>
+<p>Google trata los datos de la descarga según <a href="https://policies.google.com/privacy?hl=es">su propia política de privacidad</a>. Al autor le da estadísticas generales y, si en Android has aceptado compartir datos de uso, informes de fallos. Ni unas ni otros dicen quién eres.</p>
+<h2>Cuánto se guardan los datos y cómo borrarlos</h2>
+<p>Los datos siguen en tu dispositivo hasta que los borras. Puedes borrar cada alarma o recordatorio en la app, o todo a la vez si borras su almacenamiento en los ajustes de Android o la desinstalas. Las copias de seguridad se gestionan desde tu cuenta de Google.</p>
+<h2>Contacto</h2>
+<p>Para cualquier duda sobre privacidad, escribe a <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Tu dirección y tu mensaje solo se usan para responderte, y se borran si lo pides.</p>
+<h2>Cambios</h2>
+<p>Si algo de esto cambia, se actualizarán esta página y su fecha.</p>
+</section>
+
+<section id="pt" lang="pt">
+<h1>Política de privacidade do n00n</h1>
+<p class="date">Última atualização: 28 de dezembro de 2026</p>
+<p class="lead">O n00n não coleta seus dados nem os envia a ninguém. Não tem contas, anúncios nem ferramentas de análise, e não se conecta à internet.</p>
+<p>Esta política é do n00n, o app para Android feito por Roberto Sánchez.</p>
+<h2>O que o app guarda</h2>
+<p>Para funcionar, o n00n guarda no seu dispositivo o que você coloca nele:</p>
+<ul>
+<li><strong>Alarmes:</strong> horário, dias, nome, cor e como avisam.</li>
+<li><strong>Timer:</strong> a duração e quando termina.</li>
+<li><strong>Lembretes:</strong> nome, descrição e horários. Se você os usa para remédios, esse texto pode revelar algo sobre a sua saúde.</li>
+<li><strong>Widgets e protetor de tela:</strong> a aparência e, se você escolher uma, a cidade cuja hora eles mostram. Ela é escolhida em uma lista: o n00n não usa a sua localização.</li>
+<li><strong>Configurações:</strong> por exemplo, o tema ou por quanto tempo adiar um alarme.</li>
+</ul>
+<p>Tudo fica no espaço privado do app, que os outros apps não podem ler. Nem o autor nem terceiros recebem esses dados.</p>
+<h2>O backup do Android</h2>
+<p>Se o backup do dispositivo estiver ativado, o Android pode incluir esses dados no backup da sua Conta do Google e passá-los para um celular novo. Quem faz isso é o Android, não o n00n, e o autor não pode ver essa cópia. Você pode desativá-lo nas configurações do Android.</p>
+<h2>Permissões</h2>
+<ul>
+<li><strong>Notificações e tela cheia:</strong> para mostrar os alarmes, o timer e os lembretes, mesmo com o celular bloqueado.</li>
+<li><strong>Alarmes exatos, funcionar em segundo plano e manter o celular ativo:</strong> para tocar na hora certa e continuar tocando com o app fechado.</li>
+<li><strong>Executar ao ligar:</strong> para programar de novo os seus alarmes depois de reiniciar.</li>
+<li><strong>Vibração:</strong> para avisar sem som.</li>
+</ul>
+<p>Os alarmes também podem fazer a lanterna piscar. O n00n não tira fotos nem grava vídeos.</p>
+<p>O Android também pode mostrar o acesso à rede, ao armazenamento e à sobreposição a outros apps. Eles são adicionados pelas ferramentas com que o n00n é feito, e o app não os usa.</p>
+<p>Com o celular bloqueado, o nome de um alarme aparece quando ele avisa. O de um lembrete, só se o seu celular mostrar ali o conteúdo das notificações.</p>
+<h2>Se você instalar pelo Google Play</h2>
+<p>O Google trata os dados do download de acordo com <a href="https://policies.google.com/privacy?hl=pt">a própria política de privacidade</a>. Ele fornece ao autor estatísticas gerais e, se você aceitou compartilhar dados de uso no Android, relatórios de falhas. Nenhum deles diz quem você é.</p>
+<h2>Por quanto tempo os dados ficam guardados e como apagá-los</h2>
+<p>Os dados ficam no seu dispositivo até você apagá-los. Você pode apagar cada alarme ou lembrete no app, ou tudo de uma vez limpando o armazenamento do app nas configurações do Android ou desinstalando-o. Os backups são gerenciados na sua Conta do Google.</p>
+<h2>Contato</h2>
+<p>Para qualquer dúvida sobre privacidade, escreva para <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. O seu endereço e a sua mensagem são usados só para responder a você, e são apagados se você pedir.</p>
+<h2>Alterações</h2>
+<p>Se algo disso mudar, esta página e a data dela serão atualizadas.</p>
+</section>
+
+<section id="de" lang="de">
+<h1>Datenschutzerklärung von n00n</h1>
+<p class="date">Zuletzt aktualisiert: 28. Dezember 2026</p>
+<p class="lead">n00n sammelt keine Daten von dir und gibt keine weiter. Die App hat keine Konten, keine Werbung und keine Analysedienste, und sie verbindet sich nicht mit dem Internet.</p>
+<p>Diese Erklärung gilt für n00n, die Android-App von Roberto Sánchez.</p>
+<h2>Was die App speichert</h2>
+<p>Damit n00n funktioniert, speichert die App auf deinem Gerät, was du eingibst:</p>
+<ul>
+<li><strong>Wecker:</strong> Uhrzeit, Tage, Name, Farbe und die Art des Alarms.</li>
+<li><strong>Timer:</strong> Dauer und Ende.</li>
+<li><strong>Erinnerungen:</strong> Name, Beschreibung und Uhrzeiten. Wenn du sie für Medikamente nutzt, kann dieser Text etwas über deine Gesundheit verraten.</li>
+<li><strong>Widgets und Bildschirmschoner:</strong> ihr Aussehen und, falls du eine auswählst, die Stadt, deren Uhrzeit sie zeigen. Du wählst sie aus einer Liste: n00n verwendet deinen Standort nicht.</li>
+<li><strong>Einstellungen:</strong> zum Beispiel die Darstellung der App oder die Schlummerdauer.</li>
+</ul>
+<p>Alles liegt im privaten Speicher der App, den andere Apps nicht lesen können. Weder der Entwickler noch Dritte erhalten diese Daten.</p>
+<h2>Die Sicherung von Android</h2>
+<p>Wenn die Sicherung auf deinem Gerät aktiviert ist, kann Android diese Daten in die Sicherung in deinem Google-Konto aufnehmen und auf ein neues Smartphone übertragen. Das macht Android, nicht n00n, und der Entwickler kann diese Kopie nicht sehen. Du kannst sie in den Android-Einstellungen deaktivieren.</p>
+<h2>Berechtigungen</h2>
+<ul>
+<li><strong>Benachrichtigungen und Vollbild:</strong> um Wecker, Timer und Erinnerungen anzuzeigen, auch wenn das Smartphone gesperrt ist.</li>
+<li><strong>Exakte Wecker, Ausführung im Hintergrund und Ruhezustand verhindern:</strong> um pünktlich zu klingeln und weiterzuklingeln, wenn die App geschlossen ist.</li>
+<li><strong>Beim Start ausführen:</strong> um deine Wecker nach einem Neustart wieder zu stellen.</li>
+<li><strong>Vibration:</strong> um dich ohne Ton zu benachrichtigen.</li>
+</ul>
+<p>Wecker können auch die Taschenlampe blinken lassen. n00n nimmt keine Fotos oder Videos auf.</p>
+<p>Android zeigt eventuell auch den Zugriff auf das Netzwerk, auf den Speicher und das Einblenden über anderen Apps an. Diese Berechtigungen stammen von den Werkzeugen, mit denen n00n entwickelt wird, und die App nutzt sie nicht.</p>
+<p>Bei gesperrtem Smartphone ist der Name eines Weckers sichtbar, wenn er sich meldet. Der Name einer Erinnerung ist es nur, wenn dein Smartphone dort die Inhalte von Benachrichtigungen anzeigt.</p>
+<h2>Wenn du die App über Google Play installierst</h2>
+<p>Google verarbeitet die Daten des Downloads nach <a href="https://policies.google.com/privacy?hl=de">der eigenen Datenschutzerklärung</a>. Der Entwickler erhält allgemeine Statistiken und, wenn du in Android dem Teilen von Nutzungsdaten zugestimmt hast, Absturzberichte. Daraus geht nicht hervor, wer du bist.</p>
+<h2>Wie lange Daten gespeichert werden und wie du sie löschst</h2>
+<p>Die Daten bleiben auf deinem Gerät, bis du sie löschst. Du kannst jeden Wecker und jede Erinnerung in der App löschen oder alles auf einmal, indem du den Speicher der App in den Android-Einstellungen leerst oder die App deinstallierst. Sicherungen verwaltest du in deinem Google-Konto.</p>
+<h2>Kontakt</h2>
+<p>Bei Fragen zum Datenschutz schreib an <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Deine Adresse und deine Nachricht werden nur verwendet, um dir zu antworten, und auf Wunsch gelöscht.</p>
+<h2>Änderungen</h2>
+<p>Wenn sich daran etwas ändert, werden diese Seite und ihr Datum aktualisiert.</p>
+</section>
+
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité de n00n</h1>
+<p class="date">Dernière mise à jour&nbsp;: 28 décembre 2026</p>
+<p class="lead">n00n ne collecte pas vos données et ne les envoie à personne. L’application n’a ni comptes, ni publicité, ni outils d’analyse, et elle ne se connecte pas à Internet.</p>
+<p>Cette politique concerne n00n, l’application Android créée par Roberto Sánchez.</p>
+<h2>Ce que l’application enregistre</h2>
+<p>Pour fonctionner, n00n enregistre sur votre appareil ce que vous y saisissez&nbsp;:</p>
+<ul>
+<li><strong>Alarmes&nbsp;:</strong> heure, jours, nom, couleur et façon de vous avertir.</li>
+<li><strong>Minuteur&nbsp;:</strong> sa durée et l’heure à laquelle il se termine.</li>
+<li><strong>Rappels&nbsp;:</strong> nom, description et heures. Si vous les utilisez pour des médicaments, ce texte peut révéler quelque chose sur votre santé.</li>
+<li><strong>Widgets et économiseur d’écran&nbsp;:</strong> leur apparence et, si vous en choisissez une, la ville dont ils affichent l’heure. Elle se choisit dans une liste&nbsp;: n00n n’utilise pas votre position.</li>
+<li><strong>Paramètres&nbsp;:</strong> par exemple, le thème ou le délai avant qu’une alarme se répète.</li>
+</ul>
+<p>Tout reste dans l’espace privé de l’application, que les autres applications ne peuvent pas lire. Ni l’auteur ni aucun tiers ne reçoit ces données.</p>
+<h2>La sauvegarde d’Android</h2>
+<p>Si la sauvegarde de l’appareil est activée, Android peut inclure ces données dans celle de votre compte Google et les transférer sur un nouveau téléphone. C’est Android qui s’en charge, pas n00n, et l’auteur ne peut pas voir cette copie. Vous pouvez la désactiver dans les paramètres d’Android.</p>
+<h2>Autorisations</h2>
+<ul>
+<li><strong>Notifications et plein écran&nbsp;:</strong> pour afficher les alarmes, le minuteur et les rappels, même lorsque le téléphone est verrouillé.</li>
+<li><strong>Alarmes exactes, exécution en arrière-plan et maintien du téléphone en activité&nbsp;:</strong> pour sonner à l’heure et continuer de sonner lorsque l’application est fermée.</li>
+<li><strong>Exécution au démarrage&nbsp;:</strong> pour reprogrammer vos alarmes après un redémarrage.</li>
+<li><strong>Vibration&nbsp;:</strong> pour vous avertir sans son.</li>
+</ul>
+<p>Les alarmes peuvent aussi faire clignoter la lampe torche. n00n ne prend pas de photos et n’enregistre pas de vidéos.</p>
+<p>Android peut aussi indiquer l’accès au réseau, au stockage et à l’affichage par-dessus d’autres applications. Ces autorisations sont ajoutées par les outils avec lesquels n00n est conçue, et l’application ne les utilise pas.</p>
+<p>Lorsque le téléphone est verrouillé, le nom d’une alarme est visible quand elle vous avertit. Celui d’un rappel ne l’est que si votre téléphone y affiche le contenu des notifications.</p>
+<h2>Si vous l’installez depuis Google Play</h2>
+<p>Google traite les données du téléchargement selon <a href="https://policies.google.com/privacy?hl=fr">ses propres règles de confidentialité</a>. L’auteur reçoit des statistiques générales et, si vous avez accepté de partager des données d’utilisation dans Android, des rapports de plantage. Ni les unes ni les autres n’indiquent qui vous êtes.</p>
+<h2>Durée de conservation et suppression des données</h2>
+<p>Les données restent sur votre appareil jusqu’à ce que vous les supprimiez. Vous pouvez supprimer chaque alarme ou rappel dans l’application, ou tout à la fois en effaçant son espace de stockage dans les paramètres d’Android ou en la désinstallant. Les sauvegardes se gèrent depuis votre compte Google.</p>
+<h2>Contact</h2>
+<p>Pour toute question sur la confidentialité, écrivez à <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Votre adresse et votre message servent uniquement à vous répondre et sont supprimés si vous le demandez.</p>
+<h2>Modifications</h2>
+<p>Si quelque chose change, cette page et sa date seront mises à jour.</p>
+</section>
+
+<section id="it" lang="it">
+<h1>Informativa sulla privacy di n00n</h1>
+<p class="date">Ultimo aggiornamento: 28 dicembre 2026</p>
+<p class="lead">n00n non raccoglie i tuoi dati e non li invia a nessuno. Non ha account, pubblicità né strumenti di analisi, e non si connette a Internet.</p>
+<p>Questa informativa riguarda n00n, l’app per Android creata da Roberto Sánchez.</p>
+<h2>Cosa salva l’app</h2>
+<p>Per funzionare, n00n salva sul tuo dispositivo quello che inserisci:</p>
+<ul>
+<li><strong>Sveglie:</strong> ora, giorni, nome, colore e modo in cui ti avvisano.</li>
+<li><strong>Timer:</strong> la durata e quando finisce.</li>
+<li><strong>Promemoria:</strong> nome, descrizione e orari. Se li usi per i farmaci, quel testo può rivelare qualcosa sulla tua salute.</li>
+<li><strong>Widget e salvaschermo:</strong> il loro aspetto e, se ne scegli una, la città di cui mostrano l’ora. Si sceglie da un elenco: n00n non usa la tua posizione.</li>
+<li><strong>Impostazioni:</strong> per esempio il tema o di quanto posticipare una sveglia.</li>
+</ul>
+<p>Tutto resta nello spazio privato dell’app, che le altre app non possono leggere. Né l’autore né terzi ricevono questi dati.</p>
+<h2>Il backup di Android</h2>
+<p>Se il backup del dispositivo è attivo, Android può includere questi dati in quello del tuo Account Google e trasferirli su un nuovo telefono. Lo fa Android, non n00n, e l’autore non può vedere quella copia. Puoi disattivarlo nelle impostazioni di Android.</p>
+<h2>Autorizzazioni</h2>
+<ul>
+<li><strong>Notifiche e schermo intero:</strong> per mostrare le sveglie, il timer e i promemoria, anche con il telefono bloccato.</li>
+<li><strong>Sveglie esatte, esecuzione in background e telefono sempre attivo:</strong> per suonare in orario e continuare a suonare con l’app chiusa.</li>
+<li><strong>Esecuzione all’avvio:</strong> per reimpostare le sveglie dopo un riavvio.</li>
+<li><strong>Vibrazione:</strong> per avvisarti senza suono.</li>
+</ul>
+<p>Le sveglie possono anche far lampeggiare la torcia. n00n non scatta foto e non registra video.</p>
+<p>Android può indicare anche l’accesso alla rete, alla memoria e alla visualizzazione sopra altre app. Sono autorizzazioni aggiunte dagli strumenti con cui è realizzata n00n, e l’app non le usa.</p>
+<p>Con il telefono bloccato, il nome di una sveglia è visibile quando ti avvisa. Quello di un promemoria lo è solo se il telefono mostra lì il contenuto delle notifiche.</p>
+<h2>Se la installi da Google Play</h2>
+<p>Google tratta i dati del download secondo <a href="https://policies.google.com/privacy?hl=it">le proprie norme sulla privacy</a>. All’autore fornisce statistiche generali e, se in Android hai accettato di condividere i dati di utilizzo, segnalazioni di arresti anomali. Nessuno di questi dati dice chi sei.</p>
+<h2>Per quanto tempo restano i dati e come eliminarli</h2>
+<p>I dati restano sul tuo dispositivo finché non li elimini. Puoi eliminare ogni sveglia o promemoria nell’app, oppure tutto insieme cancellando i dati dell’app nelle impostazioni di Android o disinstallandola. I backup si gestiscono dal tuo Account Google.</p>
+<h2>Contatti</h2>
+<p>Per qualsiasi domanda sulla privacy, scrivi a <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Il tuo indirizzo e il tuo messaggio servono solo per risponderti e vengono eliminati se lo chiedi.</p>
+<h2>Modifiche</h2>
+<p>Se qualcosa cambia, questa pagina e la sua data verranno aggiornate.</p>
+</section>
+
+</main>
+<script>
+  // Enseña solo un idioma: el del enlace (#es), el del navegador o, si no lo tenemos, el inglés.
+  const sections = [...document.querySelectorAll('section')];
+  const has = (id) => sections.some((section) => section.id === id);
+  function show() {
+    const asked = [location.hash.slice(1), ...navigator.languages.map((tag) => tag.slice(0, 2))];
+    const chosen = asked.find(has) ?? 'en';
+    for (const section of sections) section.classList.toggle('on', section.id === chosen);
+    for (const link of document.querySelectorAll('nav a')) {
+      if (link.lang === chosen) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    document.documentElement.lang = chosen;
+    document.title = document.querySelector('section.on h1').textContent;
+  }
+  document.body.classList.add('one');
+  addEventListener('hashchange', show);
+  show();
+</script>
+</body>
+</html>
