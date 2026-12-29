@@ -10,7 +10,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apps · dvlpr.tech</title>
-<meta name="description" content="Apps made by dvlpr.tech.">
+<meta name="description" content="Free apps for Android, with no ads. iOS comes next, and smart TVs for some of them.">
 <link rel="canonical" href="https://dvlpr.tech/apps/">
 <link rel="icon" href="/apps/icono.svg" type="image/svg+xml">
 <style>
@@ -55,6 +55,11 @@
     grid-column: 1 / -1; justify-self: start; margin: .75rem 0 0; padding: .25rem .625rem;
     background: var(--tag); border-radius: .5rem; font-size: .875rem;
   }
+  .about {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.75rem 2.5rem;
+    max-width: 46rem; margin: 3.5rem auto 0;
+  }
+  .about p { margin: .375rem 0 0; color: var(--muted); }
   footer { padding-bottom: 2rem; color: var(--muted); font-size: .9375rem; text-align: center; }
   footer a { color: inherit; text-underline-offset: .2em; }
   footer a:focus-visible { outline: 2px solid var(--strong); outline-offset: 3px; }
@@ -63,7 +68,7 @@
 <body>
 <header>
   <h1>dvlpr.tech</h1>
-  <p>Apps for Android</p>
+  <p>Free apps for Android, with no ads</p>
 </header>
 <main>
   <ul class="apps">
@@ -80,6 +85,16 @@
       </a>
     </li>
   </ul>
+  <div class="about">
+    <section>
+      <h2>Free comes first</h2>
+      <p>Every app has a free version that’s useful on its own, with no ads. Some will also offer optional premium features, to help cover part of the work.</p>
+    </section>
+    <section>
+      <h2>What comes next</h2>
+      <p>For now, the apps are for Android. We plan to release iOS versions in the near future and, in some cases, smart TV versions too.</p>
+    </section>
+  </div>
 </main>
 <footer><a href="mailto:apps@dvlpr.tech">apps@dvlpr.tech</a></footer>
 </body>
