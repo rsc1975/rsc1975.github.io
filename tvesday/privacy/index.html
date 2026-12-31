@@ -1,0 +1,271 @@
+<!doctype html>
+<!--
+  La política de privacidad de TVesday. Va en https://dvlpr.tech/tvesday/privacy/, que es donde la abre la app
+  (app/src/base/privacidad.ts). Tiene que decir lo mismo que hace la app: si cambian los permisos, lo que se
+  guarda o los servicios con los que conecta, se cambia aquí en los cuatro idiomas, con la fecha.
+  No carga nada de fuera. Sin JavaScript se ven todos los idiomas, uno debajo de otro.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TVesday: Privacy policy</title>
+<meta name="description" content="Privacy policy of TVesday, an M3U playlist player and photo slideshow app for Android.">
+<link rel="canonical" href="https://dvlpr.tech/tvesday/privacy/">
+<style>
+  :root { color-scheme: light dark; --bg: #f6f6f6; --border: #d2d2d2; --strong: #111; --text: #2c2c2c; --muted: #636363; --chosen: #e50914; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141414; --border: #3a3a3a; --strong: #fff; --text: #e4e4e4; --muted: #a0a0a0; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0 auto; max-width: 42rem; padding: 2.5rem 1.25rem 4rem; background: var(--bg); color: var(--text);
+    font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  header svg { width: 11rem; height: auto; }
+  .claro { display: block; } .oscuro { display: none; }
+  @media (prefers-color-scheme: dark) { .claro { display: none; } .oscuro { display: block; } }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.75rem 0 2.5rem; }
+  nav a { padding: .5rem .875rem; border: 1px solid var(--border); border-radius: 2rem; color: var(--text); font-size: .9375rem; line-height: 1.4; text-decoration: none; }
+  nav a[aria-current] { background: var(--chosen); border-color: var(--chosen); color: #fff; }
+  section + section { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--border); }
+  /* El margen, para que un enlace como #es deje la página arriba del todo, con los idiomas a la vista. */
+  .one section { display: none; margin: 0; padding: 0; border: 0; scroll-margin-top: 100vh; }
+  .one section.on { display: block; }
+  h1, h2 { color: var(--strong); line-height: 1.25; text-wrap: balance; }
+  h1 { margin: 0; font-size: 1.875rem; }
+  h2 { margin: 2.25rem 0 .5rem; font-size: 1.25rem; }
+  .date { margin: .375rem 0 1.5rem; color: var(--muted); font-size: .9375rem; }
+  .lead { color: var(--strong); font-size: 1.1875rem; }
+  p { margin: .75rem 0; }
+  ul { margin: .75rem 0; padding-left: 1.25rem; }
+  li { margin: .375rem 0; }
+  p a { color: var(--strong); text-underline-offset: .2em; }
+  a:focus-visible { outline: 2px solid var(--strong); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<header>
+<svg class="claro" role="img" aria-label="TVesday" xmlns="http://www.w3.org/2000/svg" viewBox="0 -1300 5598.1 1520" width="560" height="152"><defs><linearGradient id="rojo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF4A3D"/><stop offset="1" stop-color="#D9152B"/></linearGradient><clipPath id="corte"><rect x="5147.1" y="-2000" width="860.0" height="4000"/><rect x="0" y="-2000" width="5147.1" height="2050"/></clipPath></defs><g class="logo-tele"><g transform="translate(0 -1300) scale(25.04334) translate(-30.22 -27.92)"><g transform="translate(54 54) scale(.82) translate(-54 -54)"><g transform="translate(0 1.5)"><g class="logo-antenas"><path pathLength="100" d="M41 24.5 L54 44 L67 24.5" fill="none" stroke="#26262C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="41" cy="24.5" r="3.8" fill="#26262C"/><circle cx="67" cy="24.5" r="3.8" fill="#26262C"/></g><rect x="25" y="42" width="58" height="42" rx="11" fill="url(#rojo)"/><rect class="logo-pantalla" x="32" y="49" width="44" height="28" rx="6" fill="#3F3F48"/><path class="logo-destello" d="M38 60 Q38.5 54.5 44 54" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/></g></g></g></g><g class="logo-nombre"><path class="logo-tv" fill="#E50914" d="M1671.1 0.0L1671.1 -610.0L1482.1 -610.0L1482.1 -745.0L2012.1 -745.0L2012.1 -610.0L1826.1 -610.0L1826.1 0.0L1671.1 0.0ZM2279.1 0.0L2024.1 -745.0L2194.1 -745.0L2386.1 -147.0L2352.1 -147.0L2544.1 -745.0L2714.1 -745.0L2459.1 0.0L2279.1 0.0Z"/><g class="logo-esday" fill="#26262C"><path d="M2983.1 12.0Q2896.1 12.0 2832.1 -26.5Q2768.1 -65.0 2733.1 -130.0Q2698.1 -195.0 2698.1 -274.0Q2698.1 -356.0 2734.6 -420.0Q2771.1 -484.0 2833.1 -521.0Q2895.1 -558.0 2973.1 -558.0Q3038.1 -558.0 3088.1 -537.5Q3138.1 -517.0 3172.6 -480.0Q3207.1 -443.0 3225.1 -394.5Q3243.1 -346.0 3243.1 -289.0Q3243.1 -273.0 3241.6 -257.5Q3240.1 -242.0 3236.1 -231.0L2827.1 -231.0L2827.1 -341.0L3151.1 -341.0L3080.1 -289.0Q3090.1 -332.0 3079.1 -365.5Q3068.1 -399.0 3040.6 -418.5Q3013.1 -438.0 2973.1 -438.0Q2934.1 -438.0 2906.1 -419.0Q2878.1 -400.0 2864.1 -363.0Q2850.1 -326.0 2853.1 -273.0Q2849.1 -227.0 2864.1 -192.0Q2879.1 -157.0 2910.1 -137.5Q2941.1 -118.0 2985.1 -118.0Q3025.1 -118.0 3053.6 -134.0Q3082.1 -150.0 3098.1 -178.0L3218.1 -121.0Q3202.1 -81.0 3167.6 -51.0Q3133.1 -21.0 3086.1 -4.5Q3039.1 12.0 2983.1 12.0ZM3535.1 12.0Q3445.1 12.0 3378.6 -30.5Q3312.1 -73.0 3288.1 -145.0L3398.1 -197.0Q3419.1 -153.0 3455.1 -128.0Q3491.1 -103.0 3535.1 -103.0Q3567.1 -103.0 3584.1 -116.0Q3601.1 -129.0 3601.1 -152.0Q3601.1 -164.0 3595.1 -172.5Q3589.1 -181.0 3577.1 -188.0Q3565.1 -195.0 3547.1 -200.0L3454.1 -226.0Q3387.1 -245.0 3351.1 -287.5Q3315.1 -330.0 3315.1 -388.0Q3315.1 -439.0 3341.1 -477.0Q3367.1 -515.0 3414.1 -536.5Q3461.1 -558.0 3522.1 -558.0Q3602.1 -558.0 3662.6 -520.5Q3723.1 -483.0 3748.1 -415.0L3637.1 -363.0Q3625.1 -397.0 3593.6 -417.5Q3562.1 -438.0 3522.1 -438.0Q3493.1 -438.0 3476.6 -426.0Q3460.1 -414.0 3460.1 -393.0Q3460.1 -382.0 3466.1 -373.0Q3472.1 -364.0 3485.6 -357.0Q3499.1 -350.0 3519.1 -344.0L3606.1 -318.0Q3674.1 -298.0 3710.1 -257.5Q3746.1 -217.0 3746.1 -158.0Q3746.1 -107.0 3719.6 -69.0Q3693.1 -31.0 3646.1 -9.5Q3599.1 12.0 3535.1 12.0ZM4083.1 12.0Q4003.1 12.0 3940.1 -26.0Q3877.1 -64.0 3840.6 -129.0Q3804.1 -194.0 3804.1 -273.0Q3804.1 -353.0 3841.1 -417.5Q3878.1 -482.0 3941.1 -520.0Q4004.1 -558.0 4082.1 -558.0Q4142.1 -558.0 4188.6 -535.5Q4235.1 -513.0 4262.1 -472.0L4239.1 -442.0L4239.1 -757.0L4389.1 -757.0L4389.1 0.0L4249.1 0.0L4249.1 -100.0L4263.1 -69.0Q4235.1 -29.0 4187.1 -8.5Q4139.1 12.0 4083.1 12.0ZM4101.1 -123.0Q4142.1 -123.0 4173.1 -142.0Q4204.1 -161.0 4221.6 -195.0Q4239.1 -229.0 4239.1 -273.0Q4239.1 -317.0 4221.6 -351.0Q4204.1 -385.0 4173.1 -404.0Q4142.1 -423.0 4101.1 -423.0Q4060.1 -423.0 4027.6 -403.5Q3995.1 -384.0 3977.1 -350.5Q3959.1 -317.0 3959.1 -273.0Q3959.1 -229.0 3977.1 -195.0Q3995.1 -161.0 4027.6 -142.0Q4060.1 -123.0 4101.1 -123.0ZM4658.1 12.0Q4599.1 12.0 4556.1 -7.0Q4513.1 -26.0 4490.1 -61.5Q4467.1 -97.0 4467.1 -146.0Q4467.1 -192.0 4488.1 -227.5Q4509.1 -263.0 4552.6 -287.0Q4596.1 -311.0 4661.1 -321.0L4828.1 -348.0L4828.1 -238.0L4688.1 -213.0Q4656.1 -207.0 4639.1 -192.5Q4622.1 -178.0 4622.1 -151.0Q4622.1 -126.0 4641.1 -112.0Q4660.1 -98.0 4688.1 -98.0Q4725.1 -98.0 4753.1 -114.0Q4781.1 -130.0 4796.6 -157.5Q4812.1 -185.0 4812.1 -218.0L4812.1 -360.0Q4812.1 -391.0 4787.6 -412.0Q4763.1 -433.0 4721.1 -433.0Q4681.1 -433.0 4650.6 -411.0Q4620.1 -389.0 4606.1 -353.0L4486.1 -410.0Q4502.1 -456.0 4537.1 -489.0Q4572.1 -522.0 4621.1 -540.0Q4670.1 -558.0 4728.1 -558.0Q4797.1 -558.0 4850.1 -533.0Q4903.1 -508.0 4932.6 -463.5Q4962.1 -419.0 4962.1 -360.0L4962.1 0.0L4822.1 0.0L4822.1 -88.0L4856.1 -94.0Q4832.1 -58.0 4803.1 -34.5Q4774.1 -11.0 4738.1 0.5Q4702.1 12.0 4658.1 12.0Z"/><g clip-path="url(#corte)"><path class="logo-y" d="M5147.1 220.0Q5123.1 220.0 5100.6 216.0Q5078.1 212.0 5061.1 203.0L5061.1 80.0Q5075.1 84.0 5094.1 87.0Q5113.1 90.0 5129.1 90.0Q5173.1 90.0 5192.1 69.5Q5211.1 49.0 5223.1 23.0L5260.1 -62.0L5258.1 63.0L5018.1 -546.0L5179.1 -546.0L5338.1 -113.0L5278.1 -113.0L5437.1 -546.0L5598.1 -546.0L5364.1 51.0Q5342.1 107.0 5310.1 145.0Q5278.1 183.0 5237.6 201.5Q5197.1 220.0 5147.1 220.0Z"/></g></g></g><path class="logo-linea" fill="#26262C" d="M65.5 89.0H5147.1V220.0H65.5A65.5 65.5 0 0 1 65.5 89.0Z"/></svg>
+<svg class="oscuro" role="img" aria-label="TVesday" xmlns="http://www.w3.org/2000/svg" viewBox="0 -1300 5598.1 1520" width="560" height="152"><defs><linearGradient id="rojo-o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF4A3D"/><stop offset="1" stop-color="#D9152B"/></linearGradient><clipPath id="corte-o"><rect x="5147.1" y="-2000" width="860.0" height="4000"/><rect x="0" y="-2000" width="5147.1" height="2050"/></clipPath></defs><g class="logo-tele"><g transform="translate(0 -1300) scale(25.04334) translate(-30.22 -27.92)"><g transform="translate(54 54) scale(.82) translate(-54 -54)"><g transform="translate(0 1.5)"><g class="logo-antenas"><path pathLength="100" d="M41 24.5 L54 44 L67 24.5" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="41" cy="24.5" r="3.8" fill="#FFFFFF"/><circle cx="67" cy="24.5" r="3.8" fill="#FFFFFF"/></g><rect x="25" y="42" width="58" height="42" rx="11" fill="url(#rojo-o)"/><rect class="logo-pantalla" x="32" y="49" width="44" height="28" rx="6" fill="#3F3F48"/><path class="logo-destello" d="M38 60 Q38.5 54.5 44 54" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/></g></g></g></g><g class="logo-nombre"><path class="logo-tv" fill="#E50914" d="M1671.1 0.0L1671.1 -610.0L1482.1 -610.0L1482.1 -745.0L2012.1 -745.0L2012.1 -610.0L1826.1 -610.0L1826.1 0.0L1671.1 0.0ZM2279.1 0.0L2024.1 -745.0L2194.1 -745.0L2386.1 -147.0L2352.1 -147.0L2544.1 -745.0L2714.1 -745.0L2459.1 0.0L2279.1 0.0Z"/><g class="logo-esday" fill="#FFFFFF"><path d="M2983.1 12.0Q2896.1 12.0 2832.1 -26.5Q2768.1 -65.0 2733.1 -130.0Q2698.1 -195.0 2698.1 -274.0Q2698.1 -356.0 2734.6 -420.0Q2771.1 -484.0 2833.1 -521.0Q2895.1 -558.0 2973.1 -558.0Q3038.1 -558.0 3088.1 -537.5Q3138.1 -517.0 3172.6 -480.0Q3207.1 -443.0 3225.1 -394.5Q3243.1 -346.0 3243.1 -289.0Q3243.1 -273.0 3241.6 -257.5Q3240.1 -242.0 3236.1 -231.0L2827.1 -231.0L2827.1 -341.0L3151.1 -341.0L3080.1 -289.0Q3090.1 -332.0 3079.1 -365.5Q3068.1 -399.0 3040.6 -418.5Q3013.1 -438.0 2973.1 -438.0Q2934.1 -438.0 2906.1 -419.0Q2878.1 -400.0 2864.1 -363.0Q2850.1 -326.0 2853.1 -273.0Q2849.1 -227.0 2864.1 -192.0Q2879.1 -157.0 2910.1 -137.5Q2941.1 -118.0 2985.1 -118.0Q3025.1 -118.0 3053.6 -134.0Q3082.1 -150.0 3098.1 -178.0L3218.1 -121.0Q3202.1 -81.0 3167.6 -51.0Q3133.1 -21.0 3086.1 -4.5Q3039.1 12.0 2983.1 12.0ZM3535.1 12.0Q3445.1 12.0 3378.6 -30.5Q3312.1 -73.0 3288.1 -145.0L3398.1 -197.0Q3419.1 -153.0 3455.1 -128.0Q3491.1 -103.0 3535.1 -103.0Q3567.1 -103.0 3584.1 -116.0Q3601.1 -129.0 3601.1 -152.0Q3601.1 -164.0 3595.1 -172.5Q3589.1 -181.0 3577.1 -188.0Q3565.1 -195.0 3547.1 -200.0L3454.1 -226.0Q3387.1 -245.0 3351.1 -287.5Q3315.1 -330.0 3315.1 -388.0Q3315.1 -439.0 3341.1 -477.0Q3367.1 -515.0 3414.1 -536.5Q3461.1 -558.0 3522.1 -558.0Q3602.1 -558.0 3662.6 -520.5Q3723.1 -483.0 3748.1 -415.0L3637.1 -363.0Q3625.1 -397.0 3593.6 -417.5Q3562.1 -438.0 3522.1 -438.0Q3493.1 -438.0 3476.6 -426.0Q3460.1 -414.0 3460.1 -393.0Q3460.1 -382.0 3466.1 -373.0Q3472.1 -364.0 3485.6 -357.0Q3499.1 -350.0 3519.1 -344.0L3606.1 -318.0Q3674.1 -298.0 3710.1 -257.5Q3746.1 -217.0 3746.1 -158.0Q3746.1 -107.0 3719.6 -69.0Q3693.1 -31.0 3646.1 -9.5Q3599.1 12.0 3535.1 12.0ZM4083.1 12.0Q4003.1 12.0 3940.1 -26.0Q3877.1 -64.0 3840.6 -129.0Q3804.1 -194.0 3804.1 -273.0Q3804.1 -353.0 3841.1 -417.5Q3878.1 -482.0 3941.1 -520.0Q4004.1 -558.0 4082.1 -558.0Q4142.1 -558.0 4188.6 -535.5Q4235.1 -513.0 4262.1 -472.0L4239.1 -442.0L4239.1 -757.0L4389.1 -757.0L4389.1 0.0L4249.1 0.0L4249.1 -100.0L4263.1 -69.0Q4235.1 -29.0 4187.1 -8.5Q4139.1 12.0 4083.1 12.0ZM4101.1 -123.0Q4142.1 -123.0 4173.1 -142.0Q4204.1 -161.0 4221.6 -195.0Q4239.1 -229.0 4239.1 -273.0Q4239.1 -317.0 4221.6 -351.0Q4204.1 -385.0 4173.1 -404.0Q4142.1 -423.0 4101.1 -423.0Q4060.1 -423.0 4027.6 -403.5Q3995.1 -384.0 3977.1 -350.5Q3959.1 -317.0 3959.1 -273.0Q3959.1 -229.0 3977.1 -195.0Q3995.1 -161.0 4027.6 -142.0Q4060.1 -123.0 4101.1 -123.0ZM4658.1 12.0Q4599.1 12.0 4556.1 -7.0Q4513.1 -26.0 4490.1 -61.5Q4467.1 -97.0 4467.1 -146.0Q4467.1 -192.0 4488.1 -227.5Q4509.1 -263.0 4552.6 -287.0Q4596.1 -311.0 4661.1 -321.0L4828.1 -348.0L4828.1 -238.0L4688.1 -213.0Q4656.1 -207.0 4639.1 -192.5Q4622.1 -178.0 4622.1 -151.0Q4622.1 -126.0 4641.1 -112.0Q4660.1 -98.0 4688.1 -98.0Q4725.1 -98.0 4753.1 -114.0Q4781.1 -130.0 4796.6 -157.5Q4812.1 -185.0 4812.1 -218.0L4812.1 -360.0Q4812.1 -391.0 4787.6 -412.0Q4763.1 -433.0 4721.1 -433.0Q4681.1 -433.0 4650.6 -411.0Q4620.1 -389.0 4606.1 -353.0L4486.1 -410.0Q4502.1 -456.0 4537.1 -489.0Q4572.1 -522.0 4621.1 -540.0Q4670.1 -558.0 4728.1 -558.0Q4797.1 -558.0 4850.1 -533.0Q4903.1 -508.0 4932.6 -463.5Q4962.1 -419.0 4962.1 -360.0L4962.1 0.0L4822.1 0.0L4822.1 -88.0L4856.1 -94.0Q4832.1 -58.0 4803.1 -34.5Q4774.1 -11.0 4738.1 0.5Q4702.1 12.0 4658.1 12.0Z"/><g clip-path="url(#corte-o)"><path class="logo-y" d="M5147.1 220.0Q5123.1 220.0 5100.6 216.0Q5078.1 212.0 5061.1 203.0L5061.1 80.0Q5075.1 84.0 5094.1 87.0Q5113.1 90.0 5129.1 90.0Q5173.1 90.0 5192.1 69.5Q5211.1 49.0 5223.1 23.0L5260.1 -62.0L5258.1 63.0L5018.1 -546.0L5179.1 -546.0L5338.1 -113.0L5278.1 -113.0L5437.1 -546.0L5598.1 -546.0L5364.1 51.0Q5342.1 107.0 5310.1 145.0Q5278.1 183.0 5237.6 201.5Q5197.1 220.0 5147.1 220.0Z"/></g></g></g><path class="logo-linea" fill="#FFFFFF" d="M65.5 89.0H5147.1V220.0H65.5A65.5 65.5 0 0 1 65.5 89.0Z"/></svg>
+<nav aria-label="Language">
+<a href="#en" lang="en">English</a>
+<a href="#es" lang="es">Español</a>
+<a href="#fr" lang="fr">Français</a>
+<a href="#pt" lang="pt">Português</a>
+</nav>
+</header>
+<main>
+
+<section id="en" lang="en">
+<h1>TVesday privacy policy</h1>
+<p class="date">Last updated: December 29, 2026</p>
+<p class="lead">TVesday doesn’t collect your data. It has no accounts, no ads and no analytics. What you add and what you watch stays on your device, and it only goes out to the services and TVs you choose.</p>
+<p>This policy covers TVesday, the Android app made by Roberto Sánchez.</p>
+<h2>What the app stores</h2>
+<p>To do its job, TVesday stores what you enter on your device:</p>
+<ul>
+<li><strong>Playlists and program guides:</strong> their name and address, and the channels they list. If the address of a playlist includes a username or a password, those are stored with it.</li>
+<li><strong>What you use:</strong> favorites, tags and the last channels you watched.</li>
+<li><strong>Slideshows:</strong> a copy of the photos, videos and songs you add, with their dates, and the titles and captions you write. Your originals aren’t touched.</li>
+<li><strong>Connections:</strong> the permission you give in Dropbox, and the address and key of your Immich server.</li>
+<li><strong>Settings:</strong> the theme or the language, for example.</li>
+</ul>
+<p>It’s all kept in the app’s private storage, which other apps can’t read. The developer doesn’t receive any of it.</p>
+<h2>What it connects to</h2>
+<p>TVesday connects directly to these places, and only if you use them. As with any website, each one sees your IP address and handles it under its own policy:</p>
+<ul>
+<li><strong>The addresses in your playlists and guides,</strong> to download them, show channel logos and play channels. TVesday doesn’t choose or control those servers. Some don’t use an encrypted connection.</li>
+<li><strong>Google Photos,</strong> if you pick it. You choose the photos on Google’s own screen, and TVesday can only see those.</li>
+<li><strong>Dropbox,</strong> if you connect your account. It can only read: it never changes or deletes anything.</li>
+<li><strong>Your Immich server,</strong> if you connect it. Here, too, it only reads.</li>
+<li><strong>The TVs on your home network,</strong> when you send them something. While the server is on, other devices on that network can also see the slideshows you’ve prepared for the TV.</li>
+</ul>
+<h2>Google Photos data</h2>
+<p>TVesday uses the photos you pick in Google Photos only to copy them to your device and show them in your slideshows. It doesn’t send them to the developer or to anyone else, sell them, or use them for ads or to train artificial intelligence models.</p>
+<p>TVesday’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Notifications:</strong> to give you controls for what’s playing, to show how a slideshow is coming along and to let you know when your TV can see what you share.</li>
+<li><strong>Running in the background:</strong> to keep playing, prepare videos and serve the TV while you use another app.</li>
+<li><strong>Network and Wi-Fi:</strong> to download your playlists and find TVs.</li>
+</ul>
+<p>TVesday doesn’t ask for access to your photo library, location, contacts, camera or microphone. It only sees the photos you pick.</p>
+<h2>Android backup</h2>
+<p>If backup is turned on for your device, Android may include the app’s data in the backup in your Google Account, connections and slideshows included, and copy it to a new device. Android does this, not TVesday, and the developer can’t see that copy. You can turn it off in Android settings.</p>
+<h2>If you install it from Google Play</h2>
+<p>Google handles your download under <a href="https://policies.google.com/privacy">its own privacy policy</a>. It gives the developer overall statistics and, if you’ve agreed to share usage data on Android, crash reports. Neither says who you are.</p>
+<h2>How long data is kept and how to delete it</h2>
+<p>Data stays on your device until you delete it. In the app you can remove each playlist, slideshow or tag. Disconnecting Dropbox also withdraws the permission there. You can withdraw the Google Photos one from your Google Account. To delete everything at once, clear the app’s storage in Android settings or uninstall it.</p>
+<h2>Children</h2>
+<p>TVesday isn’t aimed at children, and it doesn’t collect data from anyone, whatever their age.</p>
+<h2>Contact</h2>
+<p>For any privacy question, write to <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Your address and message are used only to reply to you, and are deleted if you ask.</p>
+<h2>Changes</h2>
+<p>If any of this changes, this page and its date will be updated.</p>
+</section>
+
+<section id="es" lang="es">
+<h1>Política de privacidad de TVesday</h1>
+<p class="date">Última actualización: 29 de diciembre de 2026</p>
+<p class="lead">TVesday no recoge tus datos. No tiene cuentas, anuncios ni analítica. Lo que añades y lo que ves se queda en tu dispositivo, y solo sale hacia los servicios y las teles que elijas.</p>
+<p>Esta política es la de TVesday, la app para Android hecha por Roberto Sánchez.</p>
+<h2>Qué guarda la app</h2>
+<p>Para funcionar, TVesday guarda en tu dispositivo lo que pones en ella:</p>
+<ul>
+<li><strong>Listas y guías de programación:</strong> su nombre, su dirección y los canales que traen. Si la dirección de una lista lleva un usuario o una contraseña, se guardan con ella.</li>
+<li><strong>Lo que usas:</strong> los favoritos, las etiquetas y los últimos canales que has visto.</li>
+<li><strong>Los pases:</strong> una copia de las fotos, los vídeos y las canciones que añades, con su fecha, y los títulos y pies que escribes. Los originales no se tocan.</li>
+<li><strong>Las conexiones:</strong> el permiso que das en Dropbox, y la dirección y la clave de tu servidor Immich.</li>
+<li><strong>Los ajustes:</strong> por ejemplo, el tema o el idioma.</li>
+</ul>
+<p>Todo queda en el espacio privado de la app, que las demás no pueden leer. El autor no recibe nada.</p>
+<h2>Con qué se conecta</h2>
+<p>TVesday se conecta directamente con estos sitios, y solo si los usas. Como cualquier página web, cada uno ve tu dirección IP y la trata según su propia política:</p>
+<ul>
+<li><strong>Las direcciones de tus listas y guías,</strong> para descargarlas, enseñar los logotipos y ver los canales. TVesday no elige ni controla esos servidores. Algunos no cifran la conexión.</li>
+<li><strong>Google Fotos,</strong> si lo eliges. Las fotos se escogen en la pantalla de Google, y TVesday solo puede ver esas.</li>
+<li><strong>Dropbox,</strong> si conectas tu cuenta. Solo puede leer: nunca cambia ni borra nada.</li>
+<li><strong>Tu servidor Immich,</strong> si lo conectas. También solo para leer.</li>
+<li><strong>Las teles de tu casa,</strong> cuando les mandas algo. Mientras el servidor está encendido, los demás dispositivos de esa red también pueden ver los pases que hayas preparado para la tele.</li>
+</ul>
+<h2>Los datos de Google Fotos</h2>
+<p>TVesday usa las fotos que eliges en Google Fotos solo para copiarlas a tu dispositivo y enseñarlas en tus pases. No se las envía al autor ni a nadie más, no las vende y no las usa para publicidad ni para entrenar modelos de inteligencia artificial.</p>
+<p>El uso y la transferencia de la información recibida de las API de Google cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario de los Servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+<h2>Permisos</h2>
+<ul>
+<li><strong>Notificaciones:</strong> para darte los mandos de lo que suena, enseñar cómo va un pase y avisarte mientras la tele puede ver lo que compartes.</li>
+<li><strong>Funcionar en segundo plano:</strong> para seguir reproduciendo, preparar vídeos y atender a la tele mientras usas otra app.</li>
+<li><strong>Red y wifi:</strong> para descargar tus listas y encontrar las teles.</li>
+</ul>
+<p>TVesday no pide acceso a tu galería, tu ubicación, tus contactos, la cámara ni el micrófono. Solo ve las fotos que eliges.</p>
+<h2>La copia de seguridad de Android</h2>
+<p>Si tienes activada la copia de seguridad del dispositivo, Android puede incluir los datos de la app en la de tu cuenta de Google, también las conexiones y los pases, y pasarlos a un dispositivo nuevo. Lo hace Android, no TVesday, y el autor no puede ver esa copia. Se desactiva en los ajustes de Android.</p>
+<h2>Si la instalas desde Google Play</h2>
+<p>Google trata los datos de la descarga según <a href="https://policies.google.com/privacy?hl=es">su propia política de privacidad</a>. Al autor le da estadísticas generales y, si en Android has aceptado compartir datos de uso, informes de fallos. Ni unas ni otros dicen quién eres.</p>
+<h2>Cuánto se guardan los datos y cómo borrarlos</h2>
+<p>Los datos siguen en tu dispositivo hasta que los borras. En la app puedes quitar cada lista, pase o etiqueta. Al desconectar Dropbox se retira también allí el permiso. El de Google Fotos se retira desde tu cuenta de Google. Para borrarlo todo a la vez, borra el almacenamiento de la app en los ajustes de Android o desinstálala.</p>
+<h2>Los menores</h2>
+<p>TVesday no está pensada para niños, y no recoge datos de nadie, tenga la edad que tenga.</p>
+<h2>Contacto</h2>
+<p>Para cualquier duda sobre privacidad, escribe a <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Tu dirección y tu mensaje solo se usan para responderte, y se borran si lo pides.</p>
+<h2>Cambios</h2>
+<p>Si algo de esto cambia, se actualizarán esta página y su fecha.</p>
+</section>
+
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité de TVesday</h1>
+<p class="date">Dernière mise à jour : 29 décembre 2026</p>
+<p class="lead">TVesday ne collecte pas vos données. Pas de compte, pas de publicité, pas de mesure d’audience. Ce que vous ajoutez et ce que vous regardez reste sur votre appareil et n’en sort que vers les services et les télés que vous choisissez.</p>
+<p>Cette politique est celle de TVesday, l’application Android créée par Roberto Sánchez.</p>
+<h2>Ce que l’application enregistre</h2>
+<p>Pour fonctionner, TVesday enregistre sur votre appareil ce que vous y mettez :</p>
+<ul>
+<li><strong>Playlists et guides des programmes :</strong> leur nom, leur adresse et les chaînes qu’ils contiennent. Si l’adresse d’une playlist comporte un identifiant ou un mot de passe, ils sont enregistrés avec elle.</li>
+<li><strong>Ce que vous utilisez :</strong> les favoris, les étiquettes et les dernières chaînes regardées.</li>
+<li><strong>Les diaporamas :</strong> une copie des photos, vidéos et chansons que vous ajoutez, avec leur date, ainsi que les titres et légendes que vous écrivez. Les originaux ne sont pas modifiés.</li>
+<li><strong>Les connexions :</strong> l’autorisation donnée dans Dropbox, ainsi que l’adresse et la clé de votre serveur Immich.</li>
+<li><strong>Les réglages :</strong> le thème ou la langue, par exemple.</li>
+</ul>
+<p>Tout reste dans l’espace privé de l’application, que les autres ne peuvent pas lire. L’auteur ne reçoit rien.</p>
+<h2>À quoi elle se connecte</h2>
+<p>TVesday se connecte directement à ces endroits, et seulement si vous les utilisez. Comme tout site web, chacun voit votre adresse IP et la traite selon sa propre politique :</p>
+<ul>
+<li><strong>Les adresses de vos playlists et guides,</strong> pour les télécharger, afficher les logos et lire les chaînes. TVesday ne choisit ni ne contrôle ces serveurs. Certains ne chiffrent pas la connexion.</li>
+<li><strong>Google Photos,</strong> si vous le choisissez. Les photos se choisissent sur l’écran de Google, et TVesday ne peut voir que celles-là.</li>
+<li><strong>Dropbox,</strong> si vous connectez votre compte. Lecture seule : rien n’est jamais modifié ni supprimé.</li>
+<li><strong>Votre serveur Immich,</strong> si vous le connectez. Là aussi, en lecture seule.</li>
+<li><strong>Les télés de votre réseau,</strong> quand vous leur envoyez quelque chose. Tant que le serveur est activé, les autres appareils de ce réseau peuvent aussi voir les diaporamas que vous avez préparés pour la télé.</li>
+</ul>
+<h2>Les données de Google Photos</h2>
+<p>TVesday utilise les photos que vous choisissez dans Google Photos uniquement pour les copier sur votre appareil et les afficher dans vos diaporamas. Elle ne les envoie ni à l’auteur ni à qui que ce soit, ne les vend pas et ne les utilise ni pour la publicité ni pour entraîner des modèles d’intelligence artificielle.</p>
+<p>L’utilisation et le transfert des informations reçues des API Google respectent les <a href="https://developers.google.com/terms/api-services-user-data-policy">Règles sur les données utilisateur des services d’API Google</a>, y compris les exigences d’utilisation limitée.</p>
+<h2>Autorisations</h2>
+<ul>
+<li><strong>Notifications :</strong> pour vous donner les commandes de lecture, suivre la préparation d’un diaporama et vous signaler que la télé peut voir ce que vous partagez.</li>
+<li><strong>Fonctionnement en arrière-plan :</strong> pour continuer la lecture, préparer des vidéos et répondre à la télé pendant que vous utilisez une autre application.</li>
+<li><strong>Réseau et Wi-Fi :</strong> pour télécharger vos playlists et trouver les télés.</li>
+</ul>
+<p>TVesday ne demande pas l’accès à votre photothèque, à votre position, à vos contacts, à l’appareil photo ni au micro. Elle ne voit que les photos que vous choisissez.</p>
+<h2>La sauvegarde Android</h2>
+<p>Si la sauvegarde de l’appareil est activée, Android peut inclure les données de l’application dans celle de votre compte Google, connexions et diaporamas compris, et les copier sur un nouvel appareil. C’est Android qui le fait, pas TVesday, et l’auteur ne peut pas voir cette copie. Vous pouvez la désactiver dans les paramètres d’Android.</p>
+<h2>Si vous l’installez depuis Google Play</h2>
+<p>Google traite les données du téléchargement selon <a href="https://policies.google.com/privacy?hl=fr">ses propres règles de confidentialité</a>. L’auteur reçoit des statistiques générales et, si vous avez accepté de partager les données d’utilisation sur Android, des rapports de plantage. Rien de cela ne dit qui vous êtes.</p>
+<h2>Durée de conservation et suppression</h2>
+<p>Les données restent sur votre appareil jusqu’à ce que vous les supprimiez. Dans l’application, vous pouvez retirer chaque playlist, diaporama ou étiquette. Déconnecter Dropbox y retire aussi l’autorisation. Celle de Google Photos se retire depuis votre compte Google. Pour tout supprimer d’un coup, effacez le stockage de l’application dans les paramètres d’Android ou désinstallez-la.</p>
+<h2>Les enfants</h2>
+<p>TVesday ne s’adresse pas aux enfants et ne collecte de données sur personne, quel que soit l’âge.</p>
+<h2>Contact</h2>
+<p>Pour toute question sur la confidentialité, écrivez à <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Votre adresse et votre message ne servent qu’à vous répondre et sont supprimés si vous le demandez.</p>
+<h2>Modifications</h2>
+<p>Si quelque chose change, cette page et sa date seront mises à jour.</p>
+</section>
+
+<section id="pt" lang="pt">
+<h1>Política de privacidade do TVesday</h1>
+<p class="date">Última atualização: 29 de dezembro de 2026</p>
+<p class="lead">O TVesday não coleta seus dados. Não tem contas, anúncios nem ferramentas de análise. O que você adiciona e o que assiste fica no seu dispositivo e só sai para os serviços e as TVs que você escolher.</p>
+<p>Esta política é do TVesday, o app para Android feito por Roberto Sánchez.</p>
+<h2>O que o app guarda</h2>
+<p>Para funcionar, o TVesday guarda no seu dispositivo o que você coloca nele:</p>
+<ul>
+<li><strong>Listas e guias de programação:</strong> nome, endereço e os canais que trazem. Se o endereço de uma lista tiver um usuário ou uma senha, eles são guardados com ela.</li>
+<li><strong>O que você usa:</strong> os favoritos, as etiquetas e os últimos canais que você viu.</li>
+<li><strong>As apresentações:</strong> uma cópia das fotos, dos vídeos e das músicas que você adiciona, com a data, e os títulos e legendas que você escreve. Os originais não são alterados.</li>
+<li><strong>As conexões:</strong> a permissão que você dá no Dropbox, e o endereço e a chave do seu servidor Immich.</li>
+<li><strong>Os ajustes:</strong> por exemplo, o tema ou o idioma.</li>
+</ul>
+<p>Tudo fica no espaço privado do app, que os outros não podem ler. O autor não recebe nada.</p>
+<h2>Com o que ele se conecta</h2>
+<p>O TVesday se conecta diretamente a estes lugares, e só se você os usar. Como qualquer site, cada um vê seu endereço IP e o trata segundo a própria política:</p>
+<ul>
+<li><strong>Os endereços das suas listas e guias,</strong> para baixá-los, mostrar os logotipos e reproduzir os canais. O TVesday não escolhe nem controla esses servidores. Alguns não criptografam a conexão.</li>
+<li><strong>Google Fotos,</strong> se você o escolher. As fotos são escolhidas na tela do Google, e o TVesday só pode ver essas.</li>
+<li><strong>Dropbox,</strong> se você conectar sua conta. Ele só pode ler: nunca altera nem apaga nada.</li>
+<li><strong>Seu servidor Immich,</strong> se você o conectar. Também só para ler.</li>
+<li><strong>As TVs da sua casa,</strong> quando você manda algo para elas. Enquanto o servidor está ligado, os outros dispositivos dessa rede também podem ver as apresentações que você preparou para a TV.</li>
+</ul>
+<h2>Os dados do Google Fotos</h2>
+<p>O TVesday usa as fotos que você escolhe no Google Fotos apenas para copiá-las para o seu dispositivo e mostrá-las nas suas apresentações. Não as envia ao autor nem a mais ninguém, não as vende e não as usa para publicidade nem para treinar modelos de inteligência artificial.</p>
+<p>O uso e a transferência das informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
+<h2>Permissões</h2>
+<ul>
+<li><strong>Notificações:</strong> para dar a você os controles de reprodução, mostrar o andamento de uma apresentação e avisar enquanto a TV pode ver o que você compartilha.</li>
+<li><strong>Funcionar em segundo plano:</strong> para continuar reproduzindo, preparar vídeos e atender a TV enquanto você usa outro app.</li>
+<li><strong>Rede e Wi-Fi:</strong> para baixar suas listas e encontrar as TVs.</li>
+</ul>
+<p>O TVesday não pede acesso à sua galeria, à sua localização, aos seus contatos, à câmera nem ao microfone. Ele só vê as fotos que você escolhe.</p>
+<h2>O backup do Android</h2>
+<p>Se o backup do dispositivo estiver ativado, o Android pode incluir os dados do app no backup da sua conta do Google, também as conexões e as apresentações, e copiá-los para um dispositivo novo. Quem faz isso é o Android, não o TVesday, e o autor não pode ver essa cópia. Você pode desativá-lo nas configurações do Android.</p>
+<h2>Se você instalar pelo Google Play</h2>
+<p>O Google trata os dados do download segundo <a href="https://policies.google.com/privacy?hl=pt-BR">a própria política de privacidade</a>. Ao autor, ele dá estatísticas gerais e, se você aceitou compartilhar dados de uso no Android, relatórios de falhas. Nenhum deles diz quem você é.</p>
+<h2>Por quanto tempo os dados ficam e como apagá-los</h2>
+<p>Os dados ficam no seu dispositivo até você apagá-los. No app, você pode remover cada lista, apresentação ou etiqueta. Ao desconectar o Dropbox, a permissão também é retirada lá. A do Google Fotos é retirada na sua conta do Google. Para apagar tudo de uma vez, limpe o armazenamento do app nas configurações do Android ou desinstale-o.</p>
+<h2>Crianças</h2>
+<p>O TVesday não é voltado para crianças e não coleta dados de ninguém, seja qual for a idade.</p>
+<h2>Contato</h2>
+<p>Para qualquer dúvida sobre privacidade, escreva para <a href="mailto:r@dvlpr.tech">r@dvlpr.tech</a>. Seu endereço e sua mensagem só são usados para responder a você, e são apagados se você pedir.</p>
+<h2>Mudanças</h2>
+<p>Se algo disso mudar, esta página e a data serão atualizadas.</p>
+</section>
+
+</main>
+<script>
+  // Un idioma cada vez: el de la dirección (#es) o, si no, el del navegador.
+  const secciones = [...document.querySelectorAll('section')];
+  const enlaces = [...document.querySelectorAll('nav a')];
+  function elige() {
+    const hay = (id) => secciones.some((s) => s.id === id);
+    const id = [location.hash.slice(1), ...navigator.languages.map((l) => l.slice(0, 2))].find(hay) ?? 'en';
+    for (const s of secciones) s.classList.toggle('on', s.id === id);
+    for (const a of enlaces) a.hash === `#${id}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+    document.documentElement.lang = id;
+    document.title = document.querySelector(`#${id} h1`).textContent;
+  }
+  document.body.classList.add('one');
+  addEventListener('hashchange', elige);
+  elige();
+</script>
+</body>
+</html>
